@@ -21,8 +21,8 @@ Usuario: Jofre (papá). Responder siempre en español latinoamericano, tratamien
 - Siesta SOLO sábados, domingos y festivos escolares de Valencia (desde 07/10/2026). Noche todos los días.
 - Cuentos de vida diaria (Simón de protagonista): solo en siesta, nunca de noche (no sobreexcitar). Objetivo ≤25 %.
 - Noches: final lento y calmado, imágenes de sueño, cierre "Y colorín colorado…".
-- Inglés: martes y jueves por la noche, ~400 palabras, historia narrada y fluida (poco diálogo), recuadro "Para papá" (vocabulario, pronunciación aproximada, consejo de lectura).
-- Spidey y sus sorprendentes amigos (Spidey, Ghost-Spider, Spin, TRACE-E, Hulk, Duende Verde): 1 por semana, historias ORIGINALES, solo app, `imprimible: false` (no van a los libros impresos por derechos de autor). No reproducir tramas de Disney/Marvel.
+- Inglés: SOLO en la siesta de sábado y domingo (desde diciembre 2026; entre semana todo en español), ~400 palabras, historia narrada y fluida (poco diálogo), recuadro "Para papá" (vocabulario, pronunciación aproximada, consejo de lectura).
+- Spidey: RETIRADO el 30/11/2026 (Jofre: activa al niño, no lo ayuda a dormir). No crear más cuentos de Spidey ni de superhéroes; no hay tipo `spidey` en la app. Fechas pasadas sin siesta listadas en `_sin_siesta` de ajustes.json.
 - Temas prioritarios: compartir, portarse bien, "Todavía no puedo… ¡pero lo voy a intentar!" + "¿Me ayudas?" (no prohibir "no puedo": completar la frase). También: amigos nuevos, esperar turno, saber perder, miedos con enfoque de valentía (oscuridad, monstruos, perderse, tormentas, médico).
 - NO: princesas, temas de niñas, LGBTQ/inclusión. Sí: deportes (baloncesto), música, aventuras, clásicos de dominio público.
 - Idioma: español LATINOAMERICANO (carro, lentes, cobija, durazno, media, papa, torta, colegio, manejar, estacionar, monopatín, enojarse, acostarse). Prohibido: vosotros, coger, vale, enfadar, tumbar, gafas, coche, manta, tarta, zumo, patata, tirita, pegatina, lobezno, cole.
@@ -34,12 +34,13 @@ Usuario: Jofre (papá). Responder siempre en español latinoamericano, tratamien
 - Maestra Inés · amigos del colegio/parque: Sergio, Diego, Martín (llegó nuevo), Leo (empujaba; ya amigos), Pau (habla valenciano), Lucía, Marcos (mayor, máscara) · Eder (amigo de la familia, alto y chistoso).
 - Frases/recursos ya usados con J.A.: "regla de la mano en alto" (¡Para! ¡No me gusta!), respirar "como oler una flor / soplar una vela", "Campeonato de Ordenar", "los buenos jugadores miran a todo el equipo".
 
-## Estado al 02/11/2026
-- Agenda completa hasta el lunes 30/11/2026. 97 cuentos. Banco vacío.
+## Estado al 30/11/2026
+- Agenda completa hasta el jueves 31/12/2026. 139 cuentos. Banco vacío.
 - DESPERSONALIZACIÓN (pedido de Jofre, 02/11): los nombres reales lo activan en vez de dormirlo. NUNCA usar J.A., Inés, Sergio, Diego, Martín, Leo, Pau, Lucía, Marcos ni Eder en los textos. Personajes ficticios: Simón (protagonista "vida diaria", tipo ja), maestra Rosa, Rodrigo, Joaquín, Gabriel, Óscar, Toni, Clara, Raúl, Félix. Mamá, Papá, Abuela y Abuelo se mantienen genéricos. En la app, el tipo ja se muestra como "Vida diaria".
 - INGLÉS desde en-06: "historias" narradas en pasado, fluidas, poco diálogo, ~400 palabras (±15 %). en-01..en-05 siguen en el estilo antiguo (frases cortas y repetitivas): candidatas a reescribir.
 - Noviembre: noches n-01..n-16 (noviembre1/2.txt), inglés en-06..en-13 (ingles2.txt), siestas sp-03..sp-06 y s-01, s-02 (noviembre3.txt), más las 7 piezas del banco.
-- Próximo: diciembre (01/12 → 31/12). Festivos escolares: 8/12 y 22/12..6/1 → siesta también esos días. Aprox.: 31 noches (9 en inglés), 4-5 Spidey, siestas de fines de semana + ~13 de festivos.
+- Diciembre (publicado): noches d-01..d-31 (diciembre1..15.txt), siestas en inglés en-14..en-21 (ingles3.txt, sábados y domingos), siestas en español ds-01..ds-09 (diciembre_siestas1..3.txt, festivos entre semana: 8/12 y 22-25, 28-31/12).
+- Próximo: enero 2027 (01/01 → 31/01). Festivos escolares: hasta el 6/1 siesta también. Noche todos los días en español; siestas de sábado y domingo en inglés; sin Spidey. Revisar festivos de enero y Reyes.
 - Festivos pendientes de confirmar: días no lectivos de València ciudad (Fallas 15-18/03/2027 es propuesta).
 - Libro impreso (fase posterior): 4 tomos de 14 cuentos, 8×10", 1 ilustración por cuento, KDP color estándar (~2,90 EUR/tomo). Excluir cuentos `imprimible: false`. Antes de maquetar: cerrar textos y aprobar un cuento de muestra.
 - Fase 2 opcional: Supabase para compartir las marcas de "leído" entre los dos teléfonos.
@@ -53,4 +54,7 @@ Usuario: Jofre (papá). Responder siempre en español latinoamericano, tratamien
 - Vida diaria (Simón): la torre que se caía · el día de traer un juguete
 - Clásicos (nov.): La gallinita roja · Pedro y el lobo · Nils y el viaje con los gansos · Cómo le salió la trompa al elefante · Don Quijote y los gigantes del molino · La zorra y la cigüeña · El viento y el sol
 - Originales (nov.): El robot que aprendió a decir gracias · La semilla que quería ser árbol · El castor que construyó la presa · La ballena que cantaba nanas · El erizo que aprendió a abrazar · El viaje de la gotita de lluvia · La ardilla que quería encestar · El jardinero de las estrellas · Rayo, el perro bombero
+- Inglés (dic.): The Snowman's Red Hat · The Little Fox and the First Snow · The Penguin Who Shared His Scarf · The Star at the Top of the Tree · The Reindeer Who Arrived Late · The Gift in the Snow · The Sleepy Snowflake · The Bear Who Counted the Stars
+- Noches (dic.): El primer copo de nieve · La bufanda roja de Nacho · El soldadito de plomo · Rodrigo y el muñeco de nieve · El patito feo · Los elfos del taller de juguetes · Nube, el reno y la noche larga · Las luces del pueblo de abajo · La zorra y las uvas · El cascanueces · El pino que quería ser árbol de Navidad · Ricitos de oro y los tres osos · Joaquín y el trineo grande · La paloma y la hormiga · La campana que no sonaba · El cartero de las nieves · Un cuento de Navidad · El hombrecito de jengibre · El pastorcito y el lobo · La nutria y el río helado · La noche más larga del año · La ratita presumida · El camello que llegó tarde · La Nochebuena en la granja · El regalo más bonito · La tortuga que quería ver la nieve · El gigante que dormía en la montaña · El mapa del tesoro de invierno · El cangrejo ermitaño que cambió de casa · La lucecita que quería brillar más · El año que se fue a dormir
+- Siestas ES (dic.): Simón y el árbol de Navidad · El cuervo y la jarra · La cabra y las campanillas · Simón y las galletas de Nochebuena · El muñeco de nieve que quería ver la primavera · La sopa de piedra · La jirafa que no cabía en el trineo · Los dos amigos y el oso · El osito que quería quedarse despierto hasta las doce
 - Inglés (nov.): The Elephant Who Shared the Water · The Little Train on the Big Hill · The Cat Who Lived in the Lighthouse · The Turtle Who Learned to Swim · The Bear's Long Winter Sleep · The Owl and the Stormy Night · The Garden of Kind Words · The Moon's Night Walk
