@@ -66,11 +66,15 @@ def main():
             assert cid in por_id, f'ajuste con id desconocido: {cid}'
             agenda.setdefault(k, {})[momento] = cid
 
+    for k in ajustes.get('_sin_siesta', []):
+        agenda.get(k, {}).pop('siesta', None)
+
     usados = {cid for v in agenda.values() for cid in v.values()}
     banco = sorted(c['id'] for c in cuentos if c['id'] not in usados)
 
     # Validación: cobertura y duplicados
     errores = []
+    exentas = set(ajustes.get('_sin_siesta', []))  # fechas pasadas con Spidey retirado
     vistos = {}
     for k in sorted(agenda):
         for m, cid in agenda[k].items():
@@ -84,7 +88,7 @@ def main():
         e = agenda.get(k, {})
         if 'noche' not in e:
             errores.append(f'{k}: falta noche')
-        necesita_siesta = d < REGLA_SIESTA or d.weekday() >= 5 or k in festivos
+        necesita_siesta = (d < REGLA_SIESTA or d.weekday() >= 5 or k in festivos) and k not in exentas
         if necesita_siesta and 'siesta' not in e:
             errores.append(f'{k}: falta siesta')
         d += timedelta(days=1)
