@@ -233,5 +233,113 @@
  "2026-12-31": {
   "noche": "d-31",
   "siesta": "ds-09"
+ },
+ "_enero": "Enero 2027: eje de valores pedido por Jofre el 10/12/2026 (competir, compartir sin obligar, poner límites, educación, paciencia/emociones). 31 noches e-01..e-31; siestas en inglés sáb/dom en-22..en-31; siestas en español festivos 1, 4, 5 y 6/1 es-01..es-04.",
+ "2027-01-01": {
+  "noche": "e-01",
+  "siesta": "es-01"
+ },
+ "2027-01-02": {
+  "noche": "e-02",
+  "siesta": "en-22"
+ },
+ "2027-01-03": {
+  "noche": "e-03",
+  "siesta": "en-23"
+ },
+ "2027-01-04": {
+  "noche": "e-04",
+  "siesta": "es-02"
+ },
+ "2027-01-05": {
+  "noche": "e-05",
+  "siesta": "es-03"
+ },
+ "2027-01-06": {
+  "noche": "e-06",
+  "siesta": "es-04"
+ },
+ "2027-01-07": {
+  "noche": "e-07"
+ },
+ "2027-01-08": {
+  "noche": "e-08"
+ },
+ "2027-01-09": {
+  "noche": "e-09",
+  "siesta": "en-24"
+ },
+ "2027-01-10": {
+  "noche": "e-10",
+  "siesta": "en-25"
+ },
+ "2027-01-11": {
+  "noche": "e-11"
+ },
+ "2027-01-12": {
+  "noche": "e-12"
+ },
+ "2027-01-13": {
+  "noche": "e-13"
+ },
+ "2027-01-14": {
+  "noche": "e-14"
+ },
+ "2027-01-15": {
+  "noche": "e-15"
+ },
+ "2027-01-16": {
+  "noche": "e-16",
+  "siesta": "en-26"
+ },
+ "2027-01-17": {
+  "noche": "e-17",
+  "siesta": "en-27"
+ },
+ "2027-01-18": {
+  "noche": "e-18"
+ },
+ "2027-01-19": {
+  "noche": "e-19"
+ },
+ "2027-01-20": {
+  "noche": "e-20"
+ },
+ "2027-01-21": {
+  "noche": "e-21"
+ },
+ "2027-01-22": {
+  "noche": "e-22"
+ },
+ "2027-01-23": {
+  "noche": "e-23",
+  "siesta": "en-28"
+ },
+ "2027-01-24": {
+  "noche": "e-24",
+  "siesta": "en-29"
+ },
+ "2027-01-25": {
+  "noche": "e-25"
+ },
+ "2027-01-26": {
+  "noche": "e-26"
+ },
+ "2027-01-27": {
+  "noche": "e-27"
+ },
+ "2027-01-28": {
+  "noche": "e-28"
+ },
+ "2027-01-29": {
+  "noche": "e-29"
+ },
+ "2027-01-30": {
+  "noche": "e-30",
+  "siesta": "en-30"
+ },
+ "2027-01-31": {
+  "noche": "e-31",
+  "siesta": "en-31"
  }
 }
