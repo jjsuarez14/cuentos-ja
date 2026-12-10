@@ -24,7 +24,7 @@ Usuario: Jofre (papá). Responder siempre en español latinoamericano, tratamien
 - Inglés: SOLO en la siesta de sábado y domingo (desde diciembre 2026; entre semana todo en español), ~400 palabras, historia narrada y fluida (poco diálogo), recuadro "Para papá" (vocabulario, pronunciación aproximada, consejo de lectura).
 - Spidey: RETIRADO el 30/11/2026 (Jofre: activa al niño, no lo ayuda a dormir). No crear más cuentos de Spidey ni de superhéroes; no hay tipo `spidey` en la app. Fechas pasadas sin siesta listadas en `_sin_siesta` de ajustes.json.
 - Temas prioritarios: compartir, portarse bien, "Todavía no puedo… ¡pero lo voy a intentar!" + "¿Me ayudas?" (no prohibir "no puedo": completar la frase). También: amigos nuevos, esperar turno, saber perder, miedos con enfoque de valentía (oscuridad, monstruos, perderse, tormentas, médico).
-- NO: princesas, temas de niñas, LGBTQ/inclusión. Sí: deportes VARIADOS (fútbol, carreras, natación, trineo…; pedido de Jofre 10/12/2026: no centrarse en el baloncesto ni en la "pelota naranja"), música, aventuras, clásicos de dominio público.
+- NO: princesas, temas de niñas, LGBTQ/inclusión. Sí: deportes VARIADOS con mención libre (baloncesto sí, pero también fútbol, carreras, natación, trineo, bicicleta, tenis…; pedido de Jofre 10/12/2026: que el baloncesto no sea el único deporte), música, aventuras, clásicos de dominio público.
 - Idioma: español LATINOAMERICANO (carro, lentes, cobija, durazno, media, papa, torta, colegio, manejar, estacionar, monopatín, enojarse, acostarse). Prohibido: vosotros, coger, vale, enfadar, tumbar, gafas, coche, manta, tarta, zumo, patata, tirita, pegatina, lobezno, cole.
 - Sin meta-comentarios del autor dentro del texto ("perdón, quise decir…").
 
