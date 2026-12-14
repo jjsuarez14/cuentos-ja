@@ -8,7 +8,7 @@ Reglas:
   esas siestas pasan al banco para reutilizarlas.
 - cuentos/ajustes.json fuerza asignaciones por fecha (p. ej. siestas del banco en festivos).
 """
-import json, glob, os, sys
+import json, glob, os, re, sys
 from datetime import date, timedelta
 sys.path.insert(0, os.path.dirname(__file__))
 from parse import parse
@@ -18,6 +18,13 @@ LUNES0 = date(2026, 9, 21)
 ARRANQUE = date(2026, 9, 25)
 REGLA_SIESTA = date(2026, 10, 7)
 DIAS = ['lun', 'mar', 'mie', 'jue', 'vie', 'sab', 'dom']
+# Nombres reales del entorno del niño: prohibidos en todos los textos (ver CLAUDE.md).
+NOMBRES_REALES = re.compile(r"\b(J\.A\.|Jota A|Joffre|Inés|Sergio|Diego|Martín|Leo|Pau|Lucía|Marcos|Eder)\b")
+# Español peninsular prohibido (ver CLAUDE.md). 'vale' solo como muletilla (¡Vale!, vale,); «no se vale» sí es latino.
+PENINSULAR = re.compile(r"\b(vosotr[oa]s|os|coger|cog[eií]\w*|enfad\w*|tumb[aeó]\w*|gafas|coches?|mantas?|tartas?|"
+                        r"zumos?|patatas?|tiritas?|pegatinas?|lobezno|cole)\b|¡vale\b|(?<!se )\bvale[,.!?]", re.I)
+# Versión en español de un cuento en inglés: largo relativo admitido frente al original.
+ES_MIN, ES_MAX = 0.90, 1.45
 
 
 def cargar_festivos():
@@ -110,6 +117,29 @@ def main():
         dv = (c['palabras'] - obj) / obj
         if abs(dv) > tol:
             errores.append(f"{c['id']}: {c['palabras']} palabras ({dv:+.0%})")
+    # Versiones en español de los cuentos en inglés + nombres reales + léxico peninsular
+    for c in cuentos:
+        textos = [('', c['p'])]
+        if c['lang'] == 'en':
+            es = c.get('es')
+            if not es:
+                errores.append(f"{c['id']}: cuento en inglés sin bloque '@@ Español | título'")
+            else:
+                r = es['palabras'] / c['palabras']
+                if not ES_MIN <= r <= ES_MAX:
+                    errores.append(f"{c['id']}: versión ES con {es['palabras']} palabras ({r:.2f}× el original)")
+                textos.append((' (ES)', [es['titulo']] + es['p']))
+        elif 'es' in c:
+            errores.append(f"{c['id']}: bloque Español en un cuento que no es en inglés")
+        for suf, paras in textos:
+            for p in paras:
+                for m in NOMBRES_REALES.finditer(p):
+                    errores.append(f"{c['id']}{suf}: nombre real «{m.group(0)}»")
+                if suf or c['lang'] == 'es':
+                    for m in PENINSULAR.finditer(p):
+                        errores.append(f"{c['id']}{suf}: léxico peninsular «{m.group(0)}»")
+    con_es = sum(1 for c in cuentos if 'es' in c)
+    print(f"Inglés con versión en español: {con_es}/{sum(1 for c in cuentos if c['lang'] == 'en')}")
     if errores:
         print('ERRORES:'); [print(' -', e) for e in errores]; sys.exit(1)
     print('Validación OK')
